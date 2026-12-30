@@ -156,12 +156,12 @@ export default function About() {
               <span className="text-xs text-slate-400">Last updated: July 2026</span>
             </div>
             <div className="flex items-center gap-3">
-              <a href="#" className="inline-flex items-center gap-1.5 text-xs text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 transition-colors">
+              <a href="https://github.com/yadavnee/hospital-cl" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 transition-colors">
                 <Github size={13} />
                 Source Code
                 <ExternalLink size={10} />
               </a>
-              <a href="#" className="inline-flex items-center gap-1.5 text-xs text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 transition-colors">
+              <a href="https://yadavnee.github.io/hospital-cl/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 transition-colors">
                 <Globe size={13} />
                 Live Demo
                 <ExternalLink size={10} />
